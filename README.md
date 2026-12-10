@@ -1,4 +1,4 @@
-# RAG-ai (Memora)
+# RAG-ai
 
 RAG-ai is a local-first personal assistant prototype. It ingests supported personal information, indexes it in ChromaDB, retrieves relevant context, and uses a language model to answer questions through a web interface.
 
