@@ -1,0 +1,51 @@
+# Local secrets and authentication tokens
+.env
+.env.*
+!.env.example
+credentials.json
+token*.json
+client_secret*.json
+*.pem
+
+# Personal source data and local vector database
+/data/*
+!/data/demo/
+/data/demo/*
+!/data/demo/README.md
+!/data/demo/contacts.example.json
+!/data/demo/habits.example.json
+/chroma_db/
+
+# Local-only project notes
+/DEPLOYMENT_QUICK_REFERENCE.md
+/IMPLEMENTATION_COMPLETE.md
+
+# Python
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies, builds, and nested Git metadata
+/my-app/.git/
+/my-app/node_modules/
+/my-app/.next/
+/my-app/out/
+/my-app/.vercel/
+/my-app/.env*
+!/my-app/.env.example
+/my-app/coverage/
+/my-app/next-env.d.ts
+/my-app/*.tsbuildinfo
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.cache

@@ -1,0 +1,11 @@
+{
+  "contacts": [
+    {
+      "name": "Alex Example",
+      "relationship": "friend",
+      "birthday": "2000-01-15",
+      "phone": "+1-555-0100",
+      "notes": "Fictional demo contact"
+    }
+  ]
+}

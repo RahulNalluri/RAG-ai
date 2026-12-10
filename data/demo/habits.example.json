@@ -1,0 +1,13 @@
+{
+  "habits": {
+    "Read for 10 minutes": {
+      "name": "Read for 10 minutes",
+      "remind_times": ["08:00", "20:00"],
+      "streak": 0,
+      "best_streak": 0,
+      "last_done": null,
+      "created": "2026-01-01T08:00:00",
+      "history": []
+    }
+  }
+}
